@@ -1,7 +1,7 @@
 glfw==1.7.0
 gym==0.9.6
 imageio==2.1.2
-ipython==7.16.3
+ipython==8.10.0
 numpy==1.12.1
 Pillow==9.3.0
 progressbar==2.5
